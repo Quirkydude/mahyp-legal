@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — MaHyp</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FAF9F4;
+    --surface:#FFFFFF;
+    --ink:#1E2622;
+    --ink-soft:#5B655F;
+    --line:#E4E1D5;
+    --primary:#1C4A44;
+    --primary-light:#2E6F66;
+    --accent:#E1613F;
+    --sage:#8FA998;
+    --sage-tint:#EEF2EA;
+    --max:740px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--primary-light);}
+
+  /* Header */
+  .topbar{
+    position:sticky; top:0; z-index:10;
+    background:rgba(250,249,244,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:16px 24px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .mark{
+    width:30px;height:30px;flex-shrink:0;
+  }
+  .brand{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:1.05rem;
+    color:var(--primary);
+    letter-spacing:-0.01em;
+  }
+
+  /* Hero */
+  .hero{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:56px 24px 8px;
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-size:0.78rem;
+    font-weight:600;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:18px;
+  }
+  .eyebrow .dot{
+    width:6px;height:6px;border-radius:50%;
+    background:var(--accent);
+    animation:pulse 2.2s ease-in-out infinite;
+  }
+  @keyframes pulse{
+    0%,100%{ transform:scale(1); opacity:1; }
+    50%{ transform:scale(1.6); opacity:0.5; }
+  }
+  h1{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:clamp(2rem, 5vw, 2.7rem);
+    line-height:1.1;
+    letter-spacing:-0.02em;
+    margin:0 0 14px;
+    color:var(--primary);
+  }
+  .updated{
+    color:var(--ink-soft);
+    font-size:0.9rem;
+    margin-bottom:8px;
+  }
+  .lede{
+    color:var(--ink-soft);
+    font-size:1.02rem;
+    max-width:56ch;
+  }
+
+  /* ECG divider - signature element */
+  .ecg{
+    max-width:var(--max);
+    margin:36px auto 8px;
+    padding:0 24px;
+  }
+  .ecg svg{ width:100%; height:28px; display:block; }
+  .ecg path{
+    fill:none;
+    stroke:var(--sage);
+    stroke-width:2;
+    stroke-linecap:round;
+    stroke-linejoin:round;
+  }
+
+  main{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:24px 24px 40px;
+  }
+
+  section{
+    padding:34px 0;
+    border-bottom:1px solid var(--line);
+  }
+  section:last-of-type{ border-bottom:none; }
+
+  .num{
+    font-family:'Fraunces',serif;
+    font-size:0.8rem;
+    font-weight:600;
+    color:var(--sage);
+    letter-spacing:0.04em;
+    display:block;
+    margin-bottom:6px;
+  }
+  h2{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    font-size:1.5rem;
+    color:var(--primary);
+    margin:0 0 14px;
+    letter-spacing:-0.01em;
+  }
+  h3{
+    font-family:'Inter',sans-serif;
+    font-weight:700;
+    font-size:0.98rem;
+    color:var(--ink);
+    margin:20px 0 8px;
+  }
+  p{ margin:0 0 12px; color:var(--ink); }
+  p.muted{ color:var(--ink-soft); }
+
+  ul{
+    list-style:none;
+    margin:0 0 16px;
+    padding:0;
+  }
+  ul li{
+    position:relative;
+    padding-left:20px;
+    margin-bottom:9px;
+    color:var(--ink);
+  }
+  ul li::before{
+    content:"";
+    position:absolute;
+    left:0; top:9px;
+    width:6px; height:6px;
+    border-radius:50%;
+    background:var(--accent);
+  }
+
+  .card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:20px 22px;
+    margin-top:14px;
+  }
+  .card-note{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    background:var(--sage-tint);
+    border-radius:14px;
+    padding:18px 20px;
+    margin-top:16px;
+  }
+  .card-note svg{ flex-shrink:0; margin-top:2px; }
+  .card-note p{ margin:0; color:var(--primary); font-size:0.94rem; }
+
+  .contact-grid{
+    display:grid;
+    gap:10px;
+    margin-top:10px;
+  }
+  .contact-grid div{
+    display:flex;
+    justify-content:space-between;
+    gap:16px;
+    padding:12px 0;
+    border-bottom:1px dashed var(--line);
+    font-size:0.95rem;
+  }
+  .contact-grid div:last-child{ border-bottom:none; }
+  .contact-label{ color:var(--ink-soft); }
+
+  footer{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:20px 24px 60px;
+    color:var(--ink-soft);
+    font-size:0.85rem;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:8px;
+  }
+  footer a{ color:var(--ink-soft); text-decoration:underline; }
+
+  @media (max-width:480px){
+    .hero{ padding:40px 20px 8px; }
+    main{ padding:20px 20px 32px; }
+    .topbar-inner{ padding:14px 20px; }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    .eyebrow .dot{ animation:none; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <svg class="mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="16" cy="16" r="15" stroke="#1C4A44" stroke-width="2"/>
+        <path d="M6 16H11L13.5 9L18 23L20.5 16H26" stroke="#E1613F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand">MaHyp</span>
+    </div>
+  </div>
+
+  <div class="hero">
+    <span class="eyebrow"><span class="dot"></span>Legal</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: January 2025</p>
+    <p class="lede">This explains what MaHyp collects, why we collect it, and the control you have over your health data at every step.</p>
+  </div>
+
+  <div class="ecg">
+    <svg viewBox="0 0 700 28" preserveAspectRatio="none">
+      <path d="M0,14 L200,14 L215,4 L225,24 L235,14 L280,14 L295,8 L305,20 L315,14 L500,14 L515,4 L525,24 L535,14 L700,14"/>
+    </svg>
+  </div>
+
+  <main>
+
+    <section id="introduction">
+      <span class="num">01</span>
+      <h2>Introduction</h2>
+      <p>MaHyp ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our mobile application, MaHyp.</p>
+    </section>
+
+    <section id="information-we-collect">
+      <span class="num">02</span>
+      <h2>Information We Collect</h2>
+
+      <h3>Personal Information</h3>
+      <ul>
+        <li><strong>Name</strong> — to personalize your experience</li>
+        <li><strong>Email address</strong> — for account creation and support</li>
+        <li><strong>Phone number</strong> — for account verification via OTP</li>
+        <li><strong>Date of birth</strong> — to provide age-appropriate health insights</li>
+      </ul>
+
+      <h3>Health Information</h3>
+      <ul>
+        <li><strong>Blood pressure readings</strong> — systolic and diastolic values, heart rate, timestamps</li>
+        <li><strong>Medication information</strong> — names, dosages, schedules, adherence logs</li>
+        <li><strong>Symptoms</strong> — dizziness, headaches, nausea, if you choose to log them</li>
+        <li><strong>Notes</strong> — optional notes about your health</li>
+      </ul>
+
+      <h3>Usage Information</h3>
+      <ul>
+        <li>App features you use</li>
+        <li>Time spent in app</li>
+        <li>Device type and operating system</li>
+        <li>Crash reports and performance data</li>
+      </ul>
+    </section>
+
+    <section id="how-we-use">
+      <span class="num">03</span>
+      <h2>How We Use Your Information</h2>
+
+      <h3>Provide core services</h3>
+      <ul>
+        <li>Store and display your blood pressure readings</li>
+        <li>Manage your medication schedules and reminders</li>
+        <li>Generate health insights and reports</li>
+      </ul>
+
+      <h3>Improve our app</h3>
+      <ul>
+        <li>Analyze usage patterns to improve user experience</li>
+        <li>Fix bugs and optimize performance</li>
+        <li>Develop new features</li>
+      </ul>
+
+      <h3>Communication</h3>
+      <ul>
+        <li>Send important account notifications</li>
+        <li>Respond to your support requests</li>
+        <li>Send medication reminders, if enabled</li>
+      </ul>
+
+      <h3>Security</h3>
+      <ul>
+        <li>Verify your identity via phone OTP</li>
+        <li>Protect against unauthorized access</li>
+        <li>Monitor for suspicious activity</li>
+      </ul>
+    </section>
+
+    <section id="storage-security">
+      <span class="num">04</span>
+      <h2>Data Storage and Security</h2>
+
+      <h3>Storage</h3>
+      <ul>
+        <li>Your data is stored on Google Firebase (Firestore database)</li>
+        <li>Data is encrypted in transit (HTTPS/TLS)</li>
+        <li>Data is encrypted at rest (Firebase security)</li>
+        <li>OTP codes are temporary and expire after 5 minutes</li>
+      </ul>
+
+      <h3>Security measures</h3>
+      <ul>
+        <li>Secure authentication (phone verification)</li>
+        <li>Encrypted data transmission</li>
+        <li>Regular security audits</li>
+        <li>Access controls and authentication</li>
+      </ul>
+    </section>
+
+    <section id="data-sharing">
+      <span class="num">05</span>
+      <h2>Data Sharing</h2>
+
+      <div class="card-note">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="10" cy="10" r="9" stroke="#1C4A44" stroke-width="1.5"/>
+          <path d="M6 10L9 13L14 7" stroke="#1C4A44" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <p>We do not sell your data — ever.</p>
+      </div>
+
+      <h3 style="margin-top:22px;">We may share your data with</h3>
+      <ul>
+        <li><strong>Service providers</strong> — Firebase (Google) for database and authentication; Arkesel SMS for OTP verification only; analytics services, using anonymized data</li>
+        <li><strong>Legal requirements</strong> — if required by law or legal process, to protect our rights or safety, or to prevent fraud or security issues</li>
+        <li><strong>With your consent</strong> — if you explicitly authorize sharing, for specific purposes you approve</li>
+      </ul>
+    </section>
+
+    <section id="your-rights">
+      <span class="num">06</span>
+      <h2>Your Rights</h2>
+
+      <h3>Access and control</h3>
+      <ul>
+        <li>View all your data in the app</li>
+        <li>Edit your profile information</li>
+        <li>Export your health data</li>
+        <li>Delete your account and all data</li>
+      </ul>
+
+      <h3>Account deletion</h3>
+      <p>You can delete your account at any time:</p>
+      <ul>
+        <li>Go to Settings → Account → Delete Account</li>
+        <li>Or email us at <a href="mailto:your-support@email.com">your-support@email.com</a></li>
+        <li>All your data will be permanently deleted within 30 days</li>
+      </ul>
+      <p class="muted">See our full <a href="account-deletion.html">Account Deletion</a> page for step-by-step instructions.</p>
+
+      <h3>Data portability</h3>
+      <ul>
+        <li>Export your blood pressure history as PDF</li>
+        <li>Export medication logs</li>
+        <li>Download all your data in JSON format</li>
+      </ul>
+    </section>
+
+    <section id="childrens-privacy">
+      <span class="num">07</span>
+      <h2>Children's Privacy</h2>
+      <p>MaHyp is not intended for users under 18 years of age. We do not knowingly collect information from children under 18.</p>
+    </section>
+
+    <section id="changes">
+      <span class="num">08</span>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this privacy policy from time to time. We will notify you of any changes by:</p>
+      <ul>
+        <li>Posting the new policy in the app</li>
+        <li>Sending an email notification</li>
+        <li>Updating the "Last Updated" date</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <span class="num">09</span>
+      <h2>Contact Us</h2>
+      <p>If you have questions about this Privacy Policy, please reach out.</p>
+      <div class="card">
+        <div class="contact-grid">
+          <div><span class="contact-label">Email</span><span><a href="mailto:your-support@email.com">your-support@email.com</a></span></div>
+          <div><span class="contact-label">Website</span><span><a href="https://your-website.com">your-website.com</a></span></div>
+          <div><span class="contact-label">Address</span><span>[Your Business Address]</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2025 MaHyp. All rights reserved.</span>
+    <a href="account-deletion.html">Account Deletion</a>
+  </footer>
+
+</body>
+</html>
